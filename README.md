@@ -1,4 +1,4 @@
-# Jincove Dev — Free Browser Games & Web Tools
+# Free HTML5 Browser Games & Web Arcade
 
 Independent studio building fast, zero-download HTML5 browser games and lightweight web utilities.
 
